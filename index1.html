@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Summer Flowers — Template Replica</title>
+  <!-- <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@300;400;600;700&display=swap"
+    rel="stylesheet"> -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@300;400;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+
+<body>
+  <div class="page-bg" aria-hidden></div>
+  <div class="page-overlay" aria-hidden></div>
+  <!--<div class="left-label">Summer Email Templates</div> -->
+
+  <div class="wrap" role="main">
+    <!-- Header -->
+    <header>
+      <!-- <div class="top">
+        <div class="logo">
+          <div class="icon">F</div>
+          <div>
+            <strong style="font-family:'Playfair Display',serif">Flowers</strong>
+            <div style="font-size:12px;color:#999">Summer Collection</div>
+          </div>
+        </div>
+        <div><a class="btn" href="#shop">Shop now</a></div>
+      </div> -->
+      <div class="top">
+        <div class="logo">
+          <img src="flowerlogo2.png" alt="Flowers Logo" style="height:40px;">
+          <div>
+            <strong style="font-family:'Playfair Display',serif">Flowers</strong>
+            <div style="font-size:12px;color:#999">Summer Collection</div>
+          </div>
+        </div>
+        <div>
+          <a class="btn" href="#shop">Shop now</a>
+        </div>
+      </div>
+
+
+      <!-- <nav class="nav">
+        <a href="#">Flowers</a>
+        <a href="#">Plants</a>
+        <a href="#">Gallery</a>
+        <a href="#">Sale</a>
+      </nav> -->
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero" style="background-image:url('hero.jpg')" aria-hidden>
+        <div class="right-hero">
+          <div class="cta">
+            <h1>Summer<br /><span style="font-size:16px;color:#8a8a8a;">- New collection -</span></h1>
+            <p>Send some sunshine with a beautiful bouquet or a plant gift from our new summer collection.</p>
+            <a class="btn" href="#shop">Shop collection</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Promo Strip -->
+    <section class="promo-strip">
+      <div class="promo-item">
+        <i class="fa-solid fa-seedling"></i>
+        <div>
+          <h2>Pick of the season</h2>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </div>
+      </div>
+      <div class="promo-item">
+        <i class="fa-solid fa-gift"></i>
+        <div>
+          <h2>Give a gift that lasts</h2>
+          <p>From delectable hampers to elegant alcohol gifts.</p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- What we do -->
+    <section class="what">
+      <h1>- WHAT WE DO -</h1>
+      <p>We create beautiful, hand-crafted bouquets and potted plants for every occasion — weddings, birthdays,
+        anniversaries, housewarmings, corporate events, or simply to brighten someone's day. Each arrangement is
+        thoughtfully designed with fresh, seasonal blooms and lush greenery, bringing a touch of natural beauty to every
+        moment. Whether you're celebrating a milestone or sending a heartfelt gesture 'just because', our floral
+        creations are made to leave a lasting impression.</p>
+
+      <div class="read-more"><a class="btn" href="#">Read more</a></div>
+    </section>
+
+    <!-- Categories -->
+    <!-- <div class="cats">
+      <div class="cat clickable" onclick="openCategory('Flowers')">
+        <img src="cat1.jpg" alt="Flowers">
+        <div class="label">Flowers</div>
+        <div class="zoom">
+          <div class="icon">🔍</div>
+        </div>
+      </div>
+      <div class="cat clickable" onclick="openCategory('Plants')">
+        <img src="cat2.jpg" alt="Plants">
+        <div class="label">Plants</div>
+        <div class="zoom">
+          <div class="icon">🔍</div>
+        </div>
+      </div>
+      <div class="cat clickable" onclick="openCategory('Occasions')">
+        <img src="cat3.jpg" alt="Occasions">
+        <div class="label">Occasions</div>
+        <div class="zoom">
+          <div class="icon">🔍</div>
+        </div>
+      </div>
+    </div> -->
+    <!-- Categories Section -->
+<section class="categories">
+  <div class="cat-item" style="background-image:url('bouque.jpg')" onclick="openCategory('Bouquets')">
+    <div class="cat-overlay">Bouquets</div>
+  </div>
+  <div class="cat-item" style="background-image:url('decor.jpg')" onclick="openCategory('Home Decor')">
+    <div class="cat-overlay">Home Decor</div>
+  </div>
+  <div class="cat-item" style="background-image:url('gift.jpg')" onclick="openCategory('Gift Hampers')">
+    <div class="cat-overlay">Gift Hampers</div>
+  </div>
+</section>
+    <!-- Collection -->
+    <section id="shop" class="collection">
+      <h4>- SUMMER COLLECTION -</h4>
+      <div class="products">
+        <div class="product clickable" onclick="openProduct('Scented Sweet Peas')">
+          <img src="prod1.jpg" alt="Scented Sweet Peas">
+          <div class="price">$150.00</div>
+          <div>Scented Sweet Peas & Stocks Jug</div>
+          <a class="shop-btn" href="#">Shop now</a>
+        </div>
+        <div class="product clickable" onclick="openProduct('Summer Sensation Bouquet')">
+          <img src="prod2.jpg" alt="Summer Sensation Bouquet">
+          <div class="price">$150.00</div>
+          <div>Medium Summer Sensation Bouquet</div>
+          <a class="shop-btn" href="#">Shop now</a>
+        </div>
+      </div>
+
+      <div class="features">
+        <div class="feature"><strong>Free Shipping</strong>
+          <div>On orders over $75</div>
+        </div>
+        <div class="feature"><strong>Mobile App</strong>
+          <div>Shop anywhere, anytime</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trending products -->
+    <section class="trending">
+      <h4>- TRENDING PRODUCTS -</h4>
+      <div class="trending-grid">
+        <div class="trend clickable" onclick="openProduct('Scented Sweet Peas')">
+          <img src="prod1.jpg" alt="prod">
+          <div class="price">$150.00</div>
+          <div>Scented Sweet Peas & Stocks Jug</div>
+          <a class="shop-btn" href="#">Shop now</a>
+        </div>
+        <div class="trend clickable" onclick="openProduct('Pink Rose & Carnation')">
+          <img src="prod2.jpg" alt="prod">
+          <div class="price">$150.00</div>
+          <div>Pink Rose & Carnation Gift Bag</div>
+          <a class="shop-btn" href="#">Shop now</a>
+        </div>
+        <div class="trend clickable" onclick="openProduct('White Summer Days')">
+          <img src="prod3.jpg" alt="prod">
+          <div class="price">$150.00</div>
+          <div>White Summer Days Bouquet</div>
+          <a class="shop-btn" href="#">Shop now</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div>© <strong>Flowers</strong> — Beautiful bouquets and plants</div>
+    </footer>
+  </div>
+
+  <script>
+    function openProduct(name) {
+      alert("You clicked on product: " + name);
+    }
+    function openCategory(name) {
+      alert("You clicked on category: " + name);
+    }
+  </script>
+</body>
+
+</html>
